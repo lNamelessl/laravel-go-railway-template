@@ -49,8 +49,8 @@ Keep `APP_KEY` as it is. It encrypts session cookies and encrypted model columns
 
 | Limit | Reality |
 |---|---|
-| Idle memory | web about 10 to 29 MB, worker about 15 to 27 MB, scheduler about 20 to 28 MB, Postgres about 90 to 100 MB. The four services idle at roughly 140 to 185 MB in total. |
-| Cold build | About 75 seconds with nothing cached: Node installs 160 packages and builds 661 modules, Go downloads the module graph and compiles one binary. Three services build the same image in parallel. |
+| Idle memory | web, worker and scheduler idle at about 10 to 30 MB each, and Postgres at about 80 to 100 MB. The four services idle at roughly 130 to 190 MB in total. |
+| Cold build | About 75 seconds for a build with nothing cached: Node installs 160 packages and builds 661 modules, Go downloads the module graph and compiles one binary. A build that can reuse cached layers took 57 to 68 seconds. Three services build the same image in parallel. |
 | Framework status | Laravel for Go is in beta, before 1.0. Treat an upgrade of `go.laravel.com` as a change to review, not a routine bump, and read the framework's upgrade guide first. |
 | Version label | The welcome page and `GET /api/version` report the framework version as `0.1.0`. That is upstream's own version constant, which has not been bumped. The compiled framework is v0.2.0. |
 | What the application does | It is a skeleton. It ships the welcome page and an unauthenticated `GET /api/version`. It has no sign-up, log in or log out pages yet: add them from the framework's [authentication guide](https://laravel.com/go/docs/authentication). |
