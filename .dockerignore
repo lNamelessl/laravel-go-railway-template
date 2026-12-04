@@ -1,0 +1,27 @@
+# Version control and editors
+.git
+.codex
+.cursor
+.idea
+.nova
+.vscode
+.zed
+.DS_Store
+Thumbs.db
+
+# Local environment and build output that the image builds itself
+.env
+.env.*
+node_modules
+/app
+/app.exe
+/bootstrap/ssr
+/public/build
+/public/hot
+/storage/framework/air
+/storage/framework/air-queue
+*.log
+
+# Development-only files
+.air.toml
+.agents

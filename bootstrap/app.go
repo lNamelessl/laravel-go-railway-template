@@ -30,6 +30,11 @@ func Options() laravel.Options {
 			Health:   "/up",
 		},
 		Middleware: func(m *laravel.Middleware, cfg *config.Config) {
+			// Railway: requests arrive through Railway's edge proxy, which
+			// terminates TLS and describes the visitor in X-Forwarded-* headers.
+			// Trusting it keeps r.IP(), HTTPS detection, and generated URLs correct.
+			m.Proxies = []string{"100.64.0.0/10"}
+
 			m.Web.Append(auth.Session[models.User]{})
 
 			m.Web.Append(inertia.Middleware{
