@@ -2,7 +2,7 @@
 
 [Laravel for Go](https://laravel.com/go/docs) is the Laravel framework written in Go: routing, an ORM, migrations, queues, scheduling, sessions and Inertia. This starter deploys a Laravel for Go app **with the production pieces already wired**: a web service that runs the migrations and serves the app, a queue worker, a scheduler and Postgres. **Nothing to fill in at deploy time.** Every secret is generated per deployment, and every setting is derived from the platform or baked into the image.
 
-[![Deploy on Railway](https://railway.com/button.svg)](https://railway.app/new?github_url=https://github.com/lNamelessl/laravel-go-railway-template)
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/laravel-go-production-starter)
 
 **What is pinned:** the `laravel/go` skeleton at commit `6dd8bd22` and the framework `go.laravel.com` at tag **v0.2.0** (both 2026-12-04), Go 1.27.4, Node 22.23.5 and PostgreSQL 18.7. **Beta software:** Laravel for Go is pre-1.0 and may ship breaking changes before 1.0. v0.2.0 was its fourth tagged release in three days, so this template builds one exact version.
 
